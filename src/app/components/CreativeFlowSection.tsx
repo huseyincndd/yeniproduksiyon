@@ -1,0 +1,43 @@
+"use client";
+
+import React from 'react';
+import InfiniteSloganBanner from './InfiniteSloganBanner';
+
+interface CreativeFlowSectionProps {
+  duration?: number;
+  className?: string;
+  noBg?: boolean;
+  slogans?: string[];
+}
+
+const CreativeFlowSection: React.FC<CreativeFlowSectionProps> = ({ 
+  duration = 60,
+  className = "",
+  noBg = false,
+  slogans
+}) => {
+  return (
+    <section className={`relative py-8 lg:py-16 overflow-hidden ${className}`}>
+      {/* Background - only if noBg is false */}
+      {!noBg && (
+        <>
+          <div className="absolute inset-0 bg-gradient-to-br from-black via-gray-900 to-black" />
+          <div className="absolute inset-0 bg-noise opacity-30" />
+        </>
+      )}
+      
+      <div className="relative z-10">
+        {/* Gradient Overlay for Side Darkness */}
+        <div className="absolute inset-0 z-20 pointer-events-none">
+          <div className="absolute left-0 top-0 w-32 h-full bg-gradient-to-r from-black/80 to-transparent"></div>
+          <div className="absolute right-0 top-0 w-32 h-full bg-gradient-to-l from-black/80 to-transparent"></div>
+        </div>
+        
+        {/* Infinite Slogan Banner - Full Width */}
+        <InfiniteSloganBanner duration={duration} slogans={slogans} />
+      </div>
+    </section>
+  );
+};
+
+export default CreativeFlowSection; 

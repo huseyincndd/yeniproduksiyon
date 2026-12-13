@@ -1,0 +1,24 @@
+{
+  "name": "Yeni Prodüksiyon | İstanbul Film, Dizi ve Reklam Yapım Şirketi",
+  "short_name": "Yeni Prodüksiyon",
+  "description": "Yeni Prodüksiyon, İstanbul merkezli film, dizi, reklam ve dijital içerik yapım şirketi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/yeni-produksiyon-logo-stacked.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/images/yeni-produksiyon-logo-stacked.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
