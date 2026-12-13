@@ -56,7 +56,7 @@ const BgysPolitikasiPage = () => {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
-              src="https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_2.webp"
+              src="https://villaqrmenu.b-cdn.net/yeniproduksiyon/ofis/yeni-produksiyon-istanbul-yapim-ofisi-02.webp"
               alt="Legal Page Background"
               className="w-full h-full object-cover filter grayscale"
             />
@@ -265,9 +265,9 @@ const BgysPolitikasiPage = () => {
                         kullanabilirsiniz:
                       </p>
                       <ul className="list-disc list-inside space-y-2 ml-4">
-                        <li>E-posta: info@yeniproduksiyon.com</li>
+                        <li>E-posta: info@yeniproduksiyon.com.tr</li>
                         <li>Telefon: +90 (555) 123 45 67</li>
-                        <li>Güvenlik olayları: info@yeniproduksiyon.com</li>
+                        <li>Güvenlik olayları: info@yeniproduksiyon.com.tr</li>
                         <li>Web sitesi: İletişim formu</li>
                       </ul>
                     </div>

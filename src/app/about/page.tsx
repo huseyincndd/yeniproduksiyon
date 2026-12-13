@@ -10,6 +10,7 @@ import WhyChooseUsSection from '../components/WhyChooseUsSection';
 import WhatWeDoSection from '../components/WhatWeDoSection';
 import FAQSection from '../components/FAQSection';
 import Footer from '../components/Footer';
+import { MEDIA } from '../../lib/media';
 
 const aboutSlogans = [
   "Sinema Filmi",
@@ -32,7 +33,7 @@ const AboutPage = () => {
         <section className="relative pt-24 pb-16 lg:pt-44 lg:pb-28 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-206.webp"
+              src={MEDIA.heroes.about}
               alt="Yeni Prodüksiyon film seti, İstanbul"
               className="w-full h-full object-cover filter grayscale"
             />

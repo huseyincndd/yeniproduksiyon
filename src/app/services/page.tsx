@@ -8,6 +8,7 @@ import CustomerServicesSection from '../components/CustomerServicesSection';
 import ServicesSectionNew from '../components/ServicesSectionNew';
 import BrandsSection from '../components/BrandsSection';
 import Footer from '../components/Footer';
+import { MEDIA } from '../../lib/media';
 
 const servicesSlogans = [
   "Sinema Filmi",
@@ -30,7 +31,7 @@ const ServicesPage = () => {
         <section className="relative pt-24 pb-16 lg:pt-44 lg:pb-28 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-208.webp"
+              src={MEDIA.heroes.services}
               alt="Yeni Prodüksiyon film ve dizi seti, İstanbul"
               className="w-full h-full object-cover filter grayscale"
             />

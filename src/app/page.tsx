@@ -1,4 +1,4 @@
-'use client'
+﻿'use client'
 
 import HeroSection from './components/HeroSection'
 import IconGridSection from './components/IconGridSection'
@@ -17,12 +17,21 @@ export default function Home() {
     "@type": ["Organization", "LocalBusiness"],
     "name": "YENİ PRODÜKSİYON REKLAM",
     "alternateName": "Yeni Prodüksiyon",
-    "url": "https://yeniproduksiyon.com",
-    "logo": "https://yeniproduksiyon.com/images/yeni-produksiyon-logo.png",
-    "image": "https://yeniproduksiyon.com/images/og-image.png",
+    "url": "https://yeniproduksiyon.com.tr",
+    "logo": "https://yeniproduksiyon.com.tr/images/yeni-produksiyon-logo.png",
+    "image": "https://yeniproduksiyon.com.tr/images/og-image.png",
     "description": "Yeni Prodüksiyon, İstanbul merkezli film, dizi, reklam ve dijital içerik yapım şirketi.",
     "foundingDate": "2019",
-    "areaServed": "TR",
+    "areaServed": ["TR", "İstanbul"],
+    "knowsAbout": [
+      "Sinema Filmi Yapımcılığı",
+      "Dizi Yapımcılığı",
+      "Uygulayıcı Yapımcılık",
+      "Line Production Turkey",
+      "Reklam Filmi Yapımı",
+      "Post-Prodüksiyon Koordinasyonu",
+      "Ortak Yapım"
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "MERDİVENKÖY MAH. DİKYOL SK. B BLOK NO:2 İÇ KAPI NO:179",
@@ -33,7 +42,7 @@ export default function Home() {
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "customer service",
-      "email": "info@yeniproduksiyon.com",
+      "email": "info@yeniproduksiyon.com.tr",
       "availableLanguage": "Turkish"
     },
     "services": [

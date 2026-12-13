@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import { MEDIA } from '../../lib/media';
 
 interface SettenKareler2SectionProps {
   className?: string;
@@ -10,16 +11,7 @@ interface SettenKareler2SectionProps {
   hideSeeMore?: boolean;
 }
 
-const setFrames = [
-  { id: 1, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-202.webp", alt: "Yeni Prodüksiyon hazırlık ve ışık kurulumu" },
-  { id: 2, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-205.webp", alt: "Yeni Prodüksiyon kamera ekibi çekim anı" },
-  { id: 3, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-207.webp", alt: "Yeni Prodüksiyon reklam filmi set atmosferi" },
-  { id: 4, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-209.webp", alt: "Yeni Prodüksiyon yönetmen ve görüntü yönetmeni" },
-  { id: 5, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-212.webp", alt: "Yeni Prodüksiyon stüdyo dekor ve sahne düzeni" },
-  { id: 6, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-216.webp", alt: "Yeni Prodüksiyon dış mekân prodüksiyon ekibi" },
-  { id: 7, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-220.webp", alt: "Yeni Prodüksiyon ses kayıt ve çekim hazırlığı" },
-  { id: 8, src: "https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-224.webp", alt: "Yeni Prodüksiyon post-prodüksiyon ve monitör kontrolü" }
-];
+const setFrames = MEDIA.homeBehindTheScenes;
 
 const SettenKareler2Section: React.FC<SettenKareler2SectionProps> = ({
   className = "",

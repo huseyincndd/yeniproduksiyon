@@ -1,4 +1,4 @@
-// app/layout.tsx
+﻿// app/layout.tsx
 
 import type { Metadata } from 'next'
 import { Inter, Playfair_Display, Montserrat, Bebas_Neue, Lato, Poppins } from 'next/font/google'
@@ -46,7 +46,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://yeniproduksiyon.com'),
+  metadataBase: new URL('https://yeniproduksiyon.com.tr'),
   title: {
     default: 'Yeni Prodüksiyon | İstanbul Film, Dizi ve Reklam Yapım Şirketi',
     template: '%s | Yeni Prodüksiyon'
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'tr_TR',
-    url: 'https://yeniproduksiyon.com',
+    url: 'https://yeniproduksiyon.com.tr',
     siteName: 'Yeni Prodüksiyon',
     title: 'Yeni Prodüksiyon | İstanbul Film, Dizi ve Reklam Yapım Şirketi',
     description: 'Yeni Prodüksiyon, İstanbul merkezli film, dizi, reklam ve dijital içerik yapım şirketi. Seçili projelerimizi inceleyin, projeniz için bize ulaşın.',

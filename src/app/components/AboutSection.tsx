@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 const pillars = [
   {
@@ -37,7 +38,7 @@ const AboutSection = ({ noBg = false }: { noBg?: boolean }) => {
                 className="group relative h-[340px] sm:h-[440px] lg:h-[520px] rounded-2xl overflow-hidden ring-1 ring-white/15 bg-zinc-950 shadow-2xl"
               >
                 <img
-                  src="https://images.squarespace-cdn.com/content/v1/608164c98d4fc466c981a18c/f8227da8-5c9b-495e-bf59-40aebff66022/adidas+filmset+breaking+the+glass+commercial+at+schram+filmstudios+amsterdam.jpg"
+                  src={MEDIA.sections.homeAboutLeft}
                   alt="Yeni Prodüksiyon film ve reklam seti"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   loading="lazy"
@@ -57,7 +58,7 @@ const AboutSection = ({ noBg = false }: { noBg?: boolean }) => {
                 className="group relative h-[340px] sm:h-[440px] lg:h-[520px] mt-8 sm:mt-12 rounded-2xl overflow-hidden ring-1 ring-white/15 bg-zinc-950 shadow-2xl"
               >
                 <img
-                  src="https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/17482/286601_143854.jpeg"
+                  src={MEDIA.sections.homeAboutRight}
                   alt="Yeni Prodüksiyon stüdyo çekim hazırlığı"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   loading="lazy"

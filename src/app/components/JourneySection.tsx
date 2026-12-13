@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import { MEDIA } from '../../lib/media';
 
 const JourneySection = () => {
   const pillars = [
@@ -66,7 +67,7 @@ const JourneySection = () => {
 
               <div className="lg:col-span-3 relative h-[300px] lg:h-[380px]">
                 <img
-                  src="https://www.adobe.com/vn_vi/creativecloud/video/discover/media_159a1e642fe84ef617323500d5103b30e30e8bacf.png?width=750&format=png&optimize=medium"
+                  src={MEDIA.sections.aboutJourney}
                   alt="Yeni Prodüksiyon ekibi çekim hazırlığında"
                   className="w-full h-full object-cover"
                   loading="lazy"

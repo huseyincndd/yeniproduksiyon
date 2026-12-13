@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { motion } from 'framer-motion';
 
@@ -30,7 +30,7 @@ const FAQSection = () => {
     },
     {
       question: "Ortak yapım ve proje tekliflerini nasıl değerlendiriyorsunuz?",
-      answer: "Proje dosyası, tretman veya senaryoyu info@yeniproduksiyon.com adresinden kabul ediyoruz. Ortak yapım tekliflerini proje dosyası ve finansman yapısıyla birlikte değerlendiriyoruz."
+      answer: "Proje dosyası, tretman veya senaryoyu info@yeniproduksiyon.com.tr adresinden kabul ediyoruz. Ortak yapım tekliflerini proje dosyası ve finansman yapısıyla birlikte değerlendiriyoruz."
     },
     {
       question: "Prodüksiyon bütçesi nasıl belirleniyor?",

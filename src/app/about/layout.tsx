@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 
 const title = 'Hakkımızda | Yeni Prodüksiyon – İstanbul Film ve Dizi Yapım Şirketi';
 const description =
@@ -91,7 +91,7 @@ const faqStructuredData = {
       name: 'Ortak yapım ve proje tekliflerini nasıl değerlendiriyorsunuz?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Proje dosyası, tretman veya senaryoyu info@yeniproduksiyon.com adresinden kabul ediyoruz. Ortak yapım tekliflerini proje dosyası ve finansman yapısıyla birlikte değerlendiriyoruz.',
+        text: 'Proje dosyası, tretman veya senaryoyu info@yeniproduksiyon.com.tr adresinden kabul ediyoruz. Ortak yapım tekliflerini proje dosyası ve finansman yapısıyla birlikte değerlendiriyoruz.',
       },
     },
     {
@@ -137,6 +137,25 @@ const faqStructuredData = {
   ],
 };
 
+const breadcrumbStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Ana Sayfa',
+      item: 'https://yeniproduksiyon.com.tr',
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Hakkımızda',
+      item: 'https://yeniproduksiyon.com.tr/about',
+    },
+  ],
+};
+
 export default function AboutLayout({
   children,
 }: {
@@ -144,6 +163,10 @@ export default function AboutLayout({
 }) {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbStructuredData) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}

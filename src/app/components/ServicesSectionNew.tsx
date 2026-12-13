@@ -2,6 +2,7 @@
 
 import React, { useState, useRef, useEffect, createContext, useContext, Children, ReactNode } from 'react';
 import { motion, Transition } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 interface ProjectItem {
   id: number;
@@ -11,17 +12,7 @@ interface ProjectItem {
   poster?: string;
 }
 
-const projectsData: ProjectItem[] = Array.from({ length: 16 }, (_, i) => {
-  const num = i + 1;
-  const categories = ["SİNEMA", "DİZİ", "REKLAM", "DİJİTAL"];
-  return {
-    id: num,
-    title: `Seçili Yapım ${num}`,
-    category: categories[i % categories.length],
-    year: "2026",
-    poster: `https://villaqrmenu.b-cdn.net/nora/noraafis/nora%20yap%C4%B1m-poster-${num}.webp`
-  };
-});
+const projectsData: ProjectItem[] = MEDIA.projectPosters;
 
 type CarouselContextType = {
   index: number;

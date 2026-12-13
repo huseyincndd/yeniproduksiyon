@@ -1,32 +1,10 @@
 "use client";
 
 import { motion } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 const BrandsSection = () => {
-  const brandLogos = [
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/ajet.png', name: 'AJet' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/alliane.jpg', name: 'Allianz' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/birevim.jpg', name: 'Birevim' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/denizbank.jpg', name: 'DenizBank' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/doritos.jpg', name: 'Doritos' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/eti.jpg', name: 'Eti' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/ford.jpg', name: 'Ford' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/fuzulev.jpg', name: 'Fuzul Ev' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/Gap.png', name: 'Gap' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/getir.jpg', name: 'Getir' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/halkbank.png', name: 'Halkbank' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/lays.png', name: "Lay's" },
-    { src: "https://villaqrmenu.b-cdn.net/nora/noramarka/McDonald's.png", name: "McDonald's" },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/nescafe.png', name: 'Nescafe' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/pegasus.jpg', name: 'Pegasus' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/pepsi.jpg', name: 'Pepsi' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/petrol%20ofisi.webp', name: 'Petrol Ofisi' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/renault.jpg', name: 'Renault' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/rexona.webp', name: 'Rexona' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/shell.png', name: 'Shell' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/trendyol.jpg', name: 'Trendyol' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noramarka/%C3%BClker.png', name: 'Ülker' }
-  ];
+  const brandLogos = MEDIA.brandLogos;
 
   return (
     <section className="py-16 lg:py-24 bg-black relative overflow-hidden border-t border-white/10">

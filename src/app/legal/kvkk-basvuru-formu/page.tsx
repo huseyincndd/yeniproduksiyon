@@ -113,7 +113,7 @@ const KvkkBasvuruFormuPage = () => {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
-              src="https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_2.webp"
+              src="https://villaqrmenu.b-cdn.net/yeniproduksiyon/ofis/yeni-produksiyon-istanbul-yapim-ofisi-02.webp"
               alt="Legal Page Background"
               className="w-full h-full object-cover filter grayscale"
             />

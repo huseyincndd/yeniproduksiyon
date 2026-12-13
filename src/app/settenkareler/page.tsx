@@ -6,6 +6,7 @@ import Header from '../components/Header';
 import CreativeFlowSection from '../components/CreativeFlowSection';
 import Footer from '../components/Footer';
 import Link from 'next/link';
+import { MEDIA } from '../../lib/media';
 
 const gallerySlogans = [
   "Sinema Filmi",
@@ -21,12 +22,7 @@ const gallerySlogans = [
 const SettenKarelerPage = () => {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
 
-  // Yalnızca çalışan Bunny CDN (villaqrmenu.b-cdn.net) set kareleri (1-63)
-  const setImages = Array.from({ length: 63 }, (_, i) => ({
-    src: `https://villaqrmenu.b-cdn.net/nora/norasettenkareler/nora_yap%C4%B1m_settenkareler-${i + 1}.webp`,
-    title: `Set Karesi #${i + 1}`,
-    alt: `Yeni Prodüksiyon kamera arkası set karesi ${i + 1}`
-  }));
+  const setImages = MEDIA.galleryFrames;
 
   const handlePrev = () => {
     if (selectedIndex === null) return;
@@ -47,7 +43,7 @@ const SettenKarelerPage = () => {
         <section className="relative pt-24 pb-16 lg:pt-44 lg:pb-28 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-212.webp"
+              src={MEDIA.heroes.gallery}
               alt="Yeni Prodüksiyon kamera arkası set görüntüsü, İstanbul"
               className="w-full h-full object-cover filter grayscale"
             />

@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 const WhatWeDoSection = () => {
   const projectTypes = [
@@ -64,7 +65,7 @@ const WhatWeDoSection = () => {
             </div>
             <div className="relative overflow-hidden rounded-2xl border border-white/10">
               <img
-                src="https://img.freepik.com/premium-photo/production-team-working-together-studio_1257223-129210.jpg"
+                src={MEDIA.sections.aboutWhatWeDo}
                 alt="Yeni Prodüksiyon"
                 className="w-full h-[420px] lg:h-[520px] object-cover rounded-2xl"
                 loading="lazy"

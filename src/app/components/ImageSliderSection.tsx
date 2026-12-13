@@ -2,6 +2,7 @@
 
 import React, { useRef, useEffect, useState } from 'react';
 import styles from './ImageSlider.module.css';
+import { MEDIA } from '../../lib/media';
 
 interface ImageSliderSectionProps {
   duration?: number;
@@ -9,15 +10,9 @@ interface ImageSliderSectionProps {
   noBg?: boolean;
 }
 
-const topImages = Array.from({ length: 17 }, (_, i) => ({
-  src: `https://villaqrmenu.b-cdn.net/nora/norareklam/nora%20yap%C4%B1m%20projeleri-${i + 1}.webp`,
-  alt: `Yeni Prodüksiyon reklam ve film projesi ${i + 1}`
-}));
+const topImages = MEDIA.commercialTop;
 
-const bottomImages = Array.from({ length: 16 }, (_, i) => ({
-  src: `https://villaqrmenu.b-cdn.net/nora/norareklam/nora%20yap%C4%B1m%20projeleri-${i + 18}.webp`,
-  alt: `Yeni Prodüksiyon reklam ve film projesi ${i + 18}`
-}));
+const bottomImages = MEDIA.commercialBottom;
 
 const ImageSliderSection: React.FC<ImageSliderSectionProps> = ({
   duration = 65,

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from 'next/link';
 import Image from 'next/image';
@@ -312,8 +312,8 @@ const Footer = () => {
                     </div>
                     <div>
                       <p className="text-white font-medium">E-posta</p>
-                      <a href="mailto:info@yeniproduksiyon.com" className="text-white/80 hover:text-white transition-colors">
-                        info@yeniproduksiyon.com
+                      <a href="mailto:info@yeniproduksiyon.com.tr" className="text-white/80 hover:text-white transition-colors">
+                        info@yeniproduksiyon.com.tr
                       </a>
                     </div>
                   </div>

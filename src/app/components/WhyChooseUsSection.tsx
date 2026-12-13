@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 const WhyChooseUsSection = () => {
   const cards = [
@@ -80,7 +81,7 @@ const WhyChooseUsSection = () => {
           >
             <div className="relative overflow-hidden rounded-t-2xl lg:rounded-l-2xl lg:rounded-tr-none flex-shrink-0 bg-white p-1.5 w-full lg:w-1/2">
               <img
-                src="https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-218.webp"
+                src={MEDIA.sections.aboutWhyChooseUs}
                 alt="Yeni Prodüksiyon set ekibi"
                 className="w-full h-[380px] lg:h-full object-cover rounded-xl"
                 loading="lazy"

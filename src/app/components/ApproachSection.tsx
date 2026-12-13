@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 const ApproachSection = () => {
   const approachItems = [
@@ -38,9 +39,9 @@ const ApproachSection = () => {
   ];
 
   const images = [
-    { src: "https://www.amazingstudiosinc.com/wp-content/uploads/2023/11/5e2b66ba23cad582a6ac30f5_5-MovieMagicSetHERO.jpg", alt: "Yeni Prodüksiyon sinema filmi çekimi" },
-    { src: "https://theblackcapmedia.com/media/blogs/produksiyon_film_resim.jpg", alt: "Yeni Prodüksiyon dizi seti" },
-    { src: "https://macksennettstudios.net/wp-content/uploads/2022/01/What-is-set-design-in-film.jpg", alt: "Yeni Prodüksiyon uygulayıcı yapım çekimi" }
+    { src: MEDIA.sections.aboutApproach1, alt: "Yeni Prodüksiyon sinema filmi çekimi" },
+    { src: MEDIA.sections.aboutApproach2, alt: "Yeni Prodüksiyon dizi seti" },
+    { src: MEDIA.sections.aboutApproach3, alt: "Yeni Prodüksiyon uygulayıcı yapım çekimi" }
   ];
 
   return (

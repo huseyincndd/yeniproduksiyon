@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 const workingModels = [
   { title: "Tam Yapımcılık", description: "Geliştirme, finansman, çekim ve yayın teslimi" },
@@ -82,7 +83,7 @@ const CustomerServicesSection = () => {
             <div className="bg-gradient-to-b from-white/[0.05] to-white/[0.02] p-6 lg:p-8 rounded-2xl border border-white/10">
               <div className="relative overflow-hidden rounded-xl mb-5">
                 <img
-                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Turkey_provinces_blank_gray.svg/1200px-Turkey_provinces_blank_gray.svg.png"
+                  src={MEDIA.sections.turkeyMap}
                   alt="Yeni Prodüksiyon Türkiye çekim lokasyonları haritası"
                   className="w-full h-auto filter brightness-90"
                   loading="lazy"

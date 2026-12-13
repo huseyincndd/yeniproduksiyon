@@ -6,6 +6,7 @@ import Link from 'next/link';
 import Header from '../components/Header';
 import CreativeFlowSection from '../components/CreativeFlowSection';
 import Footer from '../components/Footer';
+import { MEDIA } from '../../lib/media';
 
 const contactSlogans = [
   "Sinema Filmi",
@@ -150,7 +151,7 @@ const ContactPage = () => {
         <section className="relative pt-24 pb-16 lg:pt-44 lg:pb-28 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_1.webp"
+              src={MEDIA.heroes.contact}
               alt="Yeni Prodüksiyon ofisi, İstanbul"
               className="w-full h-full object-cover filter grayscale"
             />
@@ -240,10 +241,10 @@ const ContactPage = () => {
                   <div>
                     <p className="text-xs uppercase tracking-wider text-white/50 mb-1">E-posta</p>
                     <a
-                      href="mailto:info@yeniproduksiyon.com"
+                      href="mailto:info@yeniproduksiyon.com.tr"
                       className="text-white/90 hover:text-white transition-colors"
                     >
-                      info@yeniproduksiyon.com
+                      info@yeniproduksiyon.com.tr
                     </a>
                   </div>
 
@@ -512,7 +513,7 @@ const ContactPage = () => {
 
                   {submitStatus === 'error' && (
                     <div className="text-red-400 text-sm bg-red-500/10 border border-red-500/30 rounded-xl px-4 py-3">
-                      Mesajınız gönderilemedi. Lütfen tekrar deneyin ya da info@yeniproduksiyon.com adresine yazın.
+                      Mesajınız gönderilemedi. Lütfen tekrar deneyin ya da info@yeniproduksiyon.com.tr adresine yazın.
                     </div>
                   )}
 

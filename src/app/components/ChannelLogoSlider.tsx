@@ -3,6 +3,7 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import styles from './ChannelLogoSlider.module.css';
+import { MEDIA } from '../../lib/media';
 
 interface ChannelLogoSliderProps {
   duration?: number;
@@ -10,17 +11,7 @@ interface ChannelLogoSliderProps {
   noBg?: boolean;
 }
 
-const channelLogos = [
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(1).png", alt: "İş birliği kanalı 1" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(1).webp", alt: "İş birliği kanalı 2" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(2).png", alt: "İş birliği kanalı 3" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(2).webp", alt: "İş birliği kanalı 4" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(3).png", alt: "İş birliği kanalı 5" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(3).webp", alt: "İş birliği kanalı 6" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(4).webp", alt: "İş birliği kanalı 7" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(7).png", alt: "İş birliği kanalı 8" },
-  { src: "https://villaqrmenu.b-cdn.net/nora/norakanallarlogo/nora%20yap%C4%B1m%20kanallar%20(8).png", alt: "İş birliği kanalı 9" }
-];
+const channelLogos = MEDIA.channelLogos;
 
 const ChannelLogoSlider: React.FC<ChannelLogoSliderProps> = ({
   duration = 35,

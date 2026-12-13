@@ -2,23 +2,14 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
+import { MEDIA } from '../../lib/media';
 
 const AboutSectionNew = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const sliderRef = useRef<HTMLDivElement>(null);
   const imageRefs = useRef<(HTMLDivElement | null)[]>([]);
 
-  // Demo ofis fotoğrafları (8 kare - yayın öncesi kendi sunucuya taşınacak)
-  const officeImages = [
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_1.webp', alt: 'Yeni Prodüksiyon Kadıköy ofis toplantı alanı' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_2.webp', alt: 'Yeni Prodüksiyon senaryo ve proje geliştirme odası' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_3.webp', alt: 'Yeni Prodüksiyon prodüksiyon planlama masası' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_4.webp', alt: 'Yeni Prodüksiyon ofis çalışma alanı, İstanbul' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_5.webp', alt: 'Yeni Prodüksiyon ortak yapım görüşme alanı' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_6.webp', alt: 'Yeni Prodüksiyon ön prodüksiyon ve bütçe planlama alanı' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_7.webp', alt: 'Yeni Prodüksiyon kurgu ve değerlendirme alanı' },
-    { src: 'https://villaqrmenu.b-cdn.net/nora/noraofisadres/fortis_film_ofis_8.webp', alt: 'Yeni Prodüksiyon Kadıköy ofisinden görünüm' }
-  ];
+  const officeImages = MEDIA.office;
 
   const scrollToImage = (index: number) => {
     const container = sliderRef.current;
@@ -217,7 +208,7 @@ const AboutSectionNew = () => {
               {/* Sağ Panel - Çalışan Set Görseli */}
               <div className="lg:col-span-6 relative min-h-[320px] lg:min-h-[460px]">
                 <img
-                  src="https://villaqrmenu.b-cdn.net/nora/noraanasayfasettenkareler/nora-setten-kareler-214.webp"
+                  src={MEDIA.sections.aboutIntro}
                   alt="Yeni Prodüksiyon set ekibi çekim sırasında"
                   className="w-full h-full object-cover"
                   loading="lazy"

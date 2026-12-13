@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 
 const title = 'Neler Yapıyoruz | Yeni Prodüksiyon – Film ve Dizi Yapımcılığı, Uygulayıcı Yapımcılık';
 const description =
@@ -34,10 +34,153 @@ export const metadata: Metadata = {
   },
 };
 
+const breadcrumbStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Ana Sayfa',
+      item: 'https://yeniproduksiyon.com.tr',
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Neler Yapıyoruz',
+      item: 'https://yeniproduksiyon.com.tr/services',
+    },
+  ],
+};
+
+const servicesStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Yeni Prodüksiyon Hizmetleri',
+  itemListElement: [
+    {
+      '@type': 'Service',
+      position: 1,
+      name: 'Sinema Filmi Yapımcılığı',
+      description:
+        'Uzun metraj filmlerin geliştirme, finansman, ön prodüksiyon, çekim, post-prodüksiyon ve sinema gösterimi için DCP teslimi.',
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+    {
+      '@type': 'Service',
+      position: 2,
+      name: 'Dizi Yapımcılığı',
+      description:
+        'Televizyon kanalları ve dijital platformlar için proje dosyası, sezon bütçesi, çekim planı, set yönetimi ve bölüm teslimi.',
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+    {
+      '@type': 'Service',
+      position: 3,
+      name: 'Uygulayıcı Yapımcılık (Line Production)',
+      description:
+        "Türkiye'de çekim yapacak ulusal ve uluslararası yapımlar için yerel bütçe, ekip, lokasyon, çekim izinleri, ekipman ve set yönetimi.",
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+    {
+      '@type': 'Service',
+      position: 4,
+      name: 'Prodüksiyon Hizmetleri',
+      description:
+        'Ön prodüksiyon, lokasyon keşfi, çekim izinleri takibi, teknik ekip ve ekipman organizasyonu ve set yönetimi.',
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+    {
+      '@type': 'Service',
+      position: 5,
+      name: 'Reklam Filmi Yapımı',
+      description:
+        'Markalar ve reklam ajansları için teklif, bütçe, PPM, çekim, post-prodüksiyon ve televizyon/sinema yayın teslimi.',
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+    {
+      '@type': 'Service',
+      position: 6,
+      name: 'Post-Prodüksiyon Koordinasyonu',
+      description:
+        'Kurgu, renk düzenleme, ses tasarımı ve miksaj, VFX koordinasyonu, kalite kontrol ve master teslimi.',
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+    {
+      '@type': 'Service',
+      position: 7,
+      name: 'Ortak Yapım',
+      description:
+        'Yerli ve yabancı yapım şirketleriyle sinema filmi ve dizi projelerinde ortak yapımcılık.',
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+    {
+      '@type': 'Service',
+      position: 8,
+      name: 'Proje ve Senaryo Geliştirme',
+      description:
+        'Fikir, tretman, senaryo ve yayıncı ile finansörlere sunulacak proje dosyası geliştirme.',
+      areaServed: 'TR',
+      provider: {
+        '@type': 'Organization',
+        name: 'YENİ PRODÜKSİYON REKLAM',
+        url: 'https://yeniproduksiyon.com.tr',
+      },
+    },
+  ],
+};
+
 export default function ServicesLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbStructuredData) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesStructuredData) }}
+      />
+      {children}
+    </>
+  );
 }
