@@ -35,14 +35,14 @@ export const MEDIA = {
   },
 
   homeBehindTheScenes: [
-    { id: 1, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-set-karesi-03.webp`, alt: 'Yeni Prodüksiyon dış mekân raylı kamera ve yapım ekibi' },
-    { id: 2, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-set-karesi-36.webp`, alt: 'Yeni Prodüksiyon yönetmen ve ekip monitör başında çekim takibi' },
-    { id: 3, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-set-karesi-47.webp`, alt: 'Yeni Prodüksiyon iç mekân jimmy jib, ışık ve kamera kurulumu' },
-    { id: 4, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-set-karesi-23.webp`, alt: 'Yeni Prodüksiyon dış mekân dolly rayı ve kamera ekibi çekim hazırlığı' },
-    { id: 5, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-kamera-arkasi-05.webp`, alt: 'Yeni Prodüksiyon dış mekân reklam filmi seti ve ışık kurulumu' },
-    { id: 6, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-set-karesi-30.webp`, alt: 'Yeni Prodüksiyon iç mekân ses kayıt ve kamera ekibi' },
-    { id: 7, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-kamera-arkasi-07.webp`, alt: 'Yeni Prodüksiyon stüdyo dolly, ışık difüzörü ve çekim ekibi' },
-    { id: 8, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-kamera-arkasi-08.webp`, alt: 'Yeni Prodüksiyon stüdyo kamera, ışık sistemleri ve set düzeni' },
+    { id: 1, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-kirmizi-isik-studyo-seti.webp`, alt: 'Yeni Prodüksiyon kırmızı ışık ve stüdyo çekim seti' },
+    { id: 2, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-gol-kenari-dis-mekan-seti.webp`, alt: 'Yeni Prodüksiyon göl kenarı dış mekân kamera ve yapım ekibi' },
+    { id: 3, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-studyo-portre-cekimi.webp`, alt: 'Yeni Prodüksiyon stüdyo ışık kurulumu ve çekim hazırlığı' },
+    { id: 4, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-studyo-isik-atmosferi.webp`, alt: 'Yeni Prodüksiyon stüdyo aydınlatma ve set atmosferi' },
+    { id: 5, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-dolly-ve-kamera-kurulumu.webp`, alt: 'Yeni Prodüksiyon dış mekân dolly rayı ve sinema kamerası kurulumu' },
+    { id: 6, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-monitor-ve-rayli-cekim.webp`, alt: 'Yeni Prodüksiyon set monitörü ve raylı kamera çekimi' },
+    { id: 7, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-steadicam-dis-mekan-cekimi.webp`, alt: 'Yeni Prodüksiyon steadicam kamera operatörü ve dış mekân ekibi' },
+    { id: 8, src: `${CDN_BASE}/setten-kareler/yeni-produksiyon-siklorama-studyo-kurulumu.webp`, alt: 'Yeni Prodüksiyon siklorama stüdyo ışık ve ekipman kurulumu' },
   ],
 
   galleryFrames: Array.from({ length: 63 }, (_, i) => {
