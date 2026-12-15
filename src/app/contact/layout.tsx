@@ -61,7 +61,7 @@ const contactPageStructuredData = {
   url: 'https://yeniproduksiyon.com.tr/contact',
   mainEntity: {
     '@type': 'Organization',
-    name: 'YENİ PRODÜKSİYON REKLAM',
+    name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
     alternateName: 'Yeni Prodüksiyon',
     email: 'info@yeniproduksiyon.com.tr',
     address: {

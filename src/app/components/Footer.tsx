@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Link from 'next/link';
 import Image from 'next/image';
@@ -111,8 +111,8 @@ const Footer = () => {
                 <p className="text-base lg:text-lg text-white/80 leading-relaxed mb-4 max-w-md font-light">
                   İstanbul merkezli film, dizi, reklam ve dijital içerik yapım şirketi.
                 </p>
-                <p className="text-xs tracking-[0.15em] text-white/50 font-medium">
-                  YENİ PRODÜKSİYON REKLAM
+                <p className="text-xs tracking-[0.12em] text-white/50 font-medium leading-relaxed max-w-md">
+                  YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ
                 </p>
               </motion.div>
 
@@ -398,7 +398,7 @@ const Footer = () => {
           <div className="container mx-auto px-4 lg:px-8 py-8">
             <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
               <p className="text-white/60 text-sm text-center lg:text-left">
-                © 2026 Yeni Prodüksiyon · YENİ PRODÜKSİYON REKLAM
+                © 2019 - 2026 Yeni Prodüksiyon · YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ
               </p>
               <div className="flex flex-wrap items-center justify-center lg:justify-end gap-4 lg:gap-6 text-sm">
                 <Link href="/legal/kvkk-politikasi" className="text-white/60 hover:text-white transition-colors whitespace-nowrap">KVKK</Link>

@@ -237,7 +237,9 @@ const ContactPage = () => {
 
                   <div>
                     <p className="text-xs uppercase tracking-wider text-white/50 mb-1">Ticari Unvan</p>
-                    <p className="text-white font-medium">YENİ PRODÜKSİYON REKLAM</p>
+                    <p className="text-white font-medium leading-relaxed">
+                      YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ
+                    </p>
                   </div>
 
                   <div>

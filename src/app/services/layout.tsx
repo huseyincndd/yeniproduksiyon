@@ -67,7 +67,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },
@@ -80,7 +80,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },
@@ -93,7 +93,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },
@@ -106,7 +106,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },
@@ -119,7 +119,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },
@@ -132,7 +132,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },
@@ -145,7 +145,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },
@@ -158,7 +158,7 @@ const servicesStructuredData = {
       areaServed: 'TR',
       provider: {
         '@type': 'Organization',
-        name: 'YENİ PRODÜKSİYON REKLAM',
+        name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
         url: 'https://yeniproduksiyon.com.tr',
       },
     },

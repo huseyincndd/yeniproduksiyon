@@ -5,7 +5,7 @@ import Header from '../components/Header';
 import CreativeFlowSection from '../components/CreativeFlowSection';
 import ServicesGridSection from '../components/ServicesGridSection';
 import CustomerServicesSection from '../components/CustomerServicesSection';
-import ServicesSectionNew from '../components/ServicesSectionNew';
+// import ServicesSectionNew from '../components/ServicesSectionNew'; // Geçici olarak gizlendi
 import BrandsSection from '../components/BrandsSection';
 import Footer from '../components/Footer';
 import { MEDIA } from '../../lib/media';
@@ -77,8 +77,9 @@ const ServicesPage = () => {
         {/* 5 & 6. Çalışma Modellerimiz & Türkiye'de Çekim */}
         <CustomerServicesSection />
 
-        {/* 7. Seçili Projeler */}
+        {/* 7. Seçili Projeler — geçici olarak gizlendi
         <ServicesSectionNew />
+        */}
 
         {/* 8. İş Birlikleri */}
         <BrandsSection />

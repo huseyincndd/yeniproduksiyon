@@ -257,10 +257,10 @@ const HeroSection = () => {
             className="flex flex-wrap items-center gap-4"
           >
             <a
-              href="#secili-projeler"
+              href="/services"
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-white text-black font-semibold text-sm sm:text-base tracking-wide hover:bg-white/90 transition-all duration-300"
             >
-              <span>Projeler</span>
+              <span>Neler Yapıyoruz</span>
             </a>
             <a
               href="/contact"

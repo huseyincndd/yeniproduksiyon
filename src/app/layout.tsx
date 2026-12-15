@@ -52,9 +52,9 @@ export const metadata: Metadata = {
     template: '%s | Yeni Prodüksiyon'
   },
   description: 'Yeni Prodüksiyon, İstanbul merkezli film, dizi, reklam ve dijital içerik yapım şirketi. Seçili projelerimizi inceleyin, projeniz için bize ulaşın.',
-  authors: [{ name: 'YENİ PRODÜKSİYON REKLAM' }],
-  creator: 'YENİ PRODÜKSİYON REKLAM',
-  publisher: 'YENİ PRODÜKSİYON REKLAM',
+  authors: [{ name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ' }],
+  creator: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
+  publisher: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
   alternates: {
     canonical: '/',
     languages: {

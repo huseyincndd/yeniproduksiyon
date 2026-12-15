@@ -143,7 +143,7 @@ export default function NotFound() {
             className="pt-12 border-t border-white/10"
           >
             <p className="text-sm text-white/50 font-light tracking-wide">
-              Yeni Prodüksiyon · YENİ PRODÜKSİYON REKLAM
+              Yeni Prodüksiyon · YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ
             </p>
             <p className="text-xs text-white/30 mt-2 font-light">
               İstanbul merkezli film, dizi ve reklam yapım şirketi

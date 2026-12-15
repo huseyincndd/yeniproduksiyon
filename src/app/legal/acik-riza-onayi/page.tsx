@@ -139,7 +139,7 @@ const AcikRizaOnayiPage = () => {
                     <div>
                       <h3 className="text-xl font-semibold text-white mb-4">1. Veri Sorumlusu</h3>
                       <p>
-                        Kişisel verilerinizin veri sorumlusu, <strong className="text-white">YENİ PRODÜKSİYON REKLAM</strong> firmasıdır.
+                        Kişisel verilerinizin veri sorumlusu, <strong className="text-white">YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ</strong> firmasıdır.
                       </p>
                     </div>
 

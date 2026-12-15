@@ -11,7 +11,7 @@ const SiteHaritasiPage = () => {
     {
       title: "Ana Sayfa",
       path: "/",
-      description: "YENİ PRODÜKSİYON REKLAM ana sayfası - Video prodüksiyon ve yaratıcı ajans hizmetleri"
+      description: "YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ ana sayfası - Video prodüksiyon ve yaratıcı ajans hizmetleri"
     },
     {
       title: "Hakkımızda",

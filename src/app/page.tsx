@@ -3,10 +3,10 @@
 import HeroSection from './components/HeroSection'
 import IconGridSection from './components/IconGridSection'
 import AboutSection from './components/AboutSection'
-import ServicesSectionNew from './components/ServicesSectionNew'
+// import ServicesSectionNew from './components/ServicesSectionNew' // Geçici olarak gizlendi
 import CreativeFlowSection from './components/CreativeFlowSection'
 import StatsSection from './components/StatsSection'
-import ImageSliderSection from './components/ImageSliderSection'
+// import ImageSliderSection from './components/ImageSliderSection' // Geçici olarak gizlendi
 import ChannelLogoSlider from './components/ChannelLogoSlider'
 import SettenKareler2Section from './components/SettenKareler2Section'
 import Footer from './components/Footer'
@@ -15,7 +15,7 @@ export default function Home() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": ["Organization", "LocalBusiness"],
-    "name": "YENİ PRODÜKSİYON REKLAM",
+    "name": "YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
     "alternateName": "Yeni Prodüksiyon",
     "url": "https://yeniproduksiyon.com.tr",
     "logo": "https://yeniproduksiyon.com.tr/images/yeni-produksiyon-logo.png",
@@ -88,25 +88,29 @@ export default function Home() {
           <div className="relative z-10">
             <AboutSection noBg />
           </div>
+          {/* Seçili Projeler — geçici olarak gizlendi
           <div className="relative z-10" id="secili-projeler">
             <ServicesSectionNew noBg />
           </div>
+          */}
           <div className="relative z-10">
             <CreativeFlowSection noBg />
           </div>
           <div className="relative z-10">
             <StatsSection noBg />
           </div>
+          {/* Kayan Reklam Görselleri — geçici olarak gizlendi
           <div className="relative z-10">
             <ImageSliderSection noBg />
           </div>
+          */}
           <div className="relative z-10">
             <ChannelLogoSlider noBg />
           </div>
         </section>
 
         {/* Behind the Scenes Section */}
-        <section className="relative bg-black">
+        <section id="kamera-arkasi" className="relative bg-black">
           <div className="relative z-10">
             <SettenKareler2Section noBg />
           </div>
