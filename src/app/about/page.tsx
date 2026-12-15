@@ -31,13 +31,14 @@ const AboutPage = () => {
       <div className="relative z-10">
         {/* 2. Açılış (Hero) */}
         <section className="relative pt-24 pb-16 lg:pt-44 lg:pb-28 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 z-0 overflow-hidden bg-black">
             <img
               src={MEDIA.heroes.about}
               alt="Yeni Prodüksiyon film seti, İstanbul"
-              className="w-full h-full object-cover filter grayscale"
+              className="w-[110%] max-w-none h-full object-cover object-top filter grayscale -ml-[8%]"
             />
-            <div className="absolute inset-0 bg-black/80" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black" />
           </div>
 
           <div className="container mx-auto px-4 lg:px-8 relative z-10">

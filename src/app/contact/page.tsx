@@ -60,7 +60,8 @@ const ContactPage = () => {
     fileLink: ''
   });
 
-  const [consent, setConsent] = useState(false);
+  const [aydinlatmaConsent, setAydinlatmaConsent] = useState(false);
+  const [acikRizaConsent, setAcikRizaConsent] = useState(false);
   const [showConsentError, setShowConsentError] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
   const [selectedCountry, setSelectedCountry] = useState('TR');
@@ -110,7 +111,7 @@ const ContactPage = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!consent) {
+    if (!aydinlatmaConsent || !acikRizaConsent) {
       setShowConsentError(true);
       return;
     }
@@ -130,7 +131,8 @@ const ContactPage = () => {
         message: '',
         fileLink: ''
       });
-      setConsent(false);
+      setAydinlatmaConsent(false);
+      setAcikRizaConsent(false);
       setSubmitStatus('success');
     } catch {
       setSubmitStatus('error');
@@ -467,41 +469,61 @@ const ContactPage = () => {
                     />
                   </div>
 
-                  {/* KVKK Onay Kutusu */}
-                  <div className="flex items-start gap-3 pt-1">
-                    <input
-                      type="checkbox"
-                      id="contact-consent"
-                      checked={consent}
-                      onChange={(e) => {
-                        setConsent(e.target.checked);
-                        if (e.target.checked) {
-                          setShowConsentError(false);
-                        }
-                      }}
-                      className="mt-1 w-4 h-4 text-white bg-white/10 border-white/20 rounded focus:ring-white focus:ring-2"
-                    />
-                    <label htmlFor="contact-consent" className="text-white/80 text-sm leading-relaxed">
-                      <Link
-                        href="/legal/aydinlatma-metni"
-                        className="text-white hover:text-white/80 transition-colors underline"
-                      >
-                        Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni
-                      </Link>
-                      &apos;ni okudum. (Gerekli hallerde{' '}
-                      <Link
-                        href="/legal/acik-riza-onayi"
-                        className="text-white hover:text-white/80 transition-colors underline"
-                      >
-                        Açık Rıza Onayı
-                      </Link>
-                      )
-                    </label>
+                  {/* KVKK Ayrı Onay Kutuları */}
+                  <div className="space-y-3 pt-1">
+                    <div className="flex items-start gap-3">
+                      <input
+                        type="checkbox"
+                        id="contact-aydinlatma"
+                        checked={aydinlatmaConsent}
+                        onChange={(e) => {
+                          setAydinlatmaConsent(e.target.checked);
+                          if (e.target.checked && acikRizaConsent) {
+                            setShowConsentError(false);
+                          }
+                        }}
+                        className="mt-1 w-4 h-4 text-white bg-white/10 border-white/20 rounded focus:ring-white focus:ring-2"
+                      />
+                      <label htmlFor="contact-aydinlatma" className="text-white/80 text-sm leading-relaxed">
+                        <Link
+                          href="/legal/aydinlatma-metni"
+                          className="text-white hover:text-white/80 transition-colors underline"
+                        >
+                          Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni
+                        </Link>
+                        &apos;ni okudum ve anladım. <span className="text-white/50">*</span>
+                      </label>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <input
+                        type="checkbox"
+                        id="contact-acik-riza"
+                        checked={acikRizaConsent}
+                        onChange={(e) => {
+                          setAcikRizaConsent(e.target.checked);
+                          if (e.target.checked && aydinlatmaConsent) {
+                            setShowConsentError(false);
+                          }
+                        }}
+                        className="mt-1 w-4 h-4 text-white bg-white/10 border-white/20 rounded focus:ring-white focus:ring-2"
+                      />
+                      <label htmlFor="contact-acik-riza" className="text-white/80 text-sm leading-relaxed">
+                        Kişisel verilerimin işlenmesine ilişkin{' '}
+                        <Link
+                          href="/legal/acik-riza-onayi"
+                          className="text-white hover:text-white/80 transition-colors underline"
+                        >
+                          Açık Rıza Onayı
+                        </Link>
+                        &apos;nı okudum ve kabul ediyorum. <span className="text-white/50">*</span>
+                      </label>
+                    </div>
                   </div>
 
                   {showConsentError && (
                     <div className="text-red-400 text-sm">
-                      Lütfen Aydınlatma Metni onay kutusunu işaretleyiniz.
+                      Lütfen Aydınlatma Metni ve Açık Rıza Onayı kutucuklarının her ikisini de işaretleyiniz.
                     </div>
                   )}
 

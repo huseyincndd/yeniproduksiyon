@@ -15,7 +15,8 @@ const Footer = () => {
     message: ''
   });
 
-  const [consent, setConsent] = useState(false);
+  const [aydinlatmaConsent, setAydinlatmaConsent] = useState(false);
+  const [acikRizaConsent, setAcikRizaConsent] = useState(false);
   const [showConsentError, setShowConsentError] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
   const [selectedCountry, setSelectedCountry] = useState('TR');
@@ -61,7 +62,7 @@ const Footer = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!consent) {
+    if (!aydinlatmaConsent || !acikRizaConsent) {
       setShowConsentError(true);
       return;
     }
@@ -69,7 +70,8 @@ const Footer = () => {
     setIsSubmitting(true);
     await new Promise(resolve => setTimeout(resolve, 800));
     setFormData({ fullName: '', company: '', email: '', phone: '', subject: 'Reklam', message: '' });
-    setConsent(false);
+    setAydinlatmaConsent(false);
+    setAcikRizaConsent(false);
     setIsSubmitting(false);
     setSubmitSuccess(true);
   };
@@ -250,29 +252,49 @@ const Footer = () => {
                     className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/60 focus:outline-none focus:border-white/60 focus:bg-white/15 transition-all resize-none"
                   />
 
-                  <div className="flex items-start gap-3">
-                    <input
-                      type="checkbox"
-                      id="consent"
-                      checked={consent}
-                      onChange={(e) => {
-                        setConsent(e.target.checked);
-                        if (e.target.checked) setShowConsentError(false);
-                      }}
-                      className="mt-1 w-4 h-4 text-white bg-white/10 border-white/20 rounded focus:ring-white focus:ring-2"
-                    />
-                    <label htmlFor="consent" className="text-white/80 text-sm leading-relaxed">
-                      <Link href="/legal/aydinlatma-metni" className="text-white hover:text-white/80 transition-colors underline">
-                        Aydınlatma Metni
-                      </Link>&apos;ni ve{' '}
-                      <Link href="/legal/acik-riza-onayi" className="text-white hover:text-white/80 transition-colors underline">
-                        Açık Rıza Onayı
-                      </Link>&apos;nı okudum ve kabul ediyorum.
-                    </label>
+                  <div className="space-y-3">
+                    <div className="flex items-start gap-3">
+                      <input
+                        type="checkbox"
+                        id="footer-aydinlatma"
+                        checked={aydinlatmaConsent}
+                        onChange={(e) => {
+                          setAydinlatmaConsent(e.target.checked);
+                          if (e.target.checked && acikRizaConsent) setShowConsentError(false);
+                        }}
+                        className="mt-1 w-4 h-4 text-white bg-white/10 border-white/20 rounded focus:ring-white focus:ring-2"
+                      />
+                      <label htmlFor="footer-aydinlatma" className="text-white/80 text-sm leading-relaxed">
+                        <Link href="/legal/aydinlatma-metni" className="text-white hover:text-white/80 transition-colors underline">
+                          Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni
+                        </Link>&apos;ni okudum ve anladım. <span className="text-white/50">*</span>
+                      </label>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <input
+                        type="checkbox"
+                        id="footer-acik-riza"
+                        checked={acikRizaConsent}
+                        onChange={(e) => {
+                          setAcikRizaConsent(e.target.checked);
+                          if (e.target.checked && aydinlatmaConsent) setShowConsentError(false);
+                        }}
+                        className="mt-1 w-4 h-4 text-white bg-white/10 border-white/20 rounded focus:ring-white focus:ring-2"
+                      />
+                      <label htmlFor="footer-acik-riza" className="text-white/80 text-sm leading-relaxed">
+                        Kişisel verilerimin işlenmesine ilişkin{' '}
+                        <Link href="/legal/acik-riza-onayi" className="text-white hover:text-white/80 transition-colors underline">
+                          Açık Rıza Onayı
+                        </Link>&apos;nı okudum ve kabul ediyorum. <span className="text-white/50">*</span>
+                      </label>
+                    </div>
                   </div>
 
                   {showConsentError && (
-                    <div className="text-red-400 text-sm">Lütfen KVKK onayını işaretleyiniz.</div>
+                    <div className="text-red-400 text-sm">
+                      Lütfen Aydınlatma Metni ve Açık Rıza Onayı kutucuklarının her ikisini de işaretleyiniz.
+                    </div>
                   )}
 
                   {submitSuccess && (
