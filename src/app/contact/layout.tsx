@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 
 const title = 'İletişim | Yeni Prodüksiyon – İstanbul Film ve Dizi Yapım Şirketi';
 const description =
@@ -42,13 +42,13 @@ const breadcrumbStructuredData = {
       '@type': 'ListItem',
       position: 1,
       name: 'Ana Sayfa',
-      item: 'https://yeniproduksiyon.com.tr',
+      item: 'https://yeniproduksiyon.com',
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'İletişim',
-      item: 'https://yeniproduksiyon.com.tr/contact',
+      item: 'https://yeniproduksiyon.com/contact',
     },
   ],
 };
@@ -58,12 +58,12 @@ const contactPageStructuredData = {
   '@type': 'ContactPage',
   name: title,
   description,
-  url: 'https://yeniproduksiyon.com.tr/contact',
+  url: 'https://yeniproduksiyon.com/contact',
   mainEntity: {
     '@type': 'Organization',
     name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
     alternateName: 'Yeni Prodüksiyon',
-    email: 'info@yeniproduksiyon.com.tr',
+    email: 'info@yeniproduksiyon.com',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'MERDİVENKÖY MAH. DİKYOL SK. B BLOK NO:2 İÇ KAPI NO:179',

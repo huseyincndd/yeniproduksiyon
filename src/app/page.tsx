@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import HeroSection from './components/HeroSection'
 import IconGridSection from './components/IconGridSection'
@@ -17,9 +17,9 @@ export default function Home() {
     "@type": ["Organization", "LocalBusiness"],
     "name": "YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
     "alternateName": "Yeni Prodüksiyon",
-    "url": "https://yeniproduksiyon.com.tr",
-    "logo": "https://yeniproduksiyon.com.tr/images/yeni-produksiyon-logo.png",
-    "image": "https://yeniproduksiyon.com.tr/images/og-image.png",
+    "url": "https://yeniproduksiyon.com",
+    "logo": "https://yeniproduksiyon.com/images/yeni-produksiyon-logo.png",
+    "image": "https://yeniproduksiyon.com/images/og-image.png",
     "description": "Yeni Prodüksiyon, İstanbul merkezli film, dizi, reklam ve dijital içerik yapım şirketi.",
     "foundingDate": "2019",
     "areaServed": ["TR", "İstanbul"],
@@ -42,7 +42,7 @@ export default function Home() {
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "customer service",
-      "email": "info@yeniproduksiyon.com.tr",
+      "email": "info@yeniproduksiyon.com",
       "availableLanguage": "Turkish"
     },
     "services": [

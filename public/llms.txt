@@ -1,4 +1,4 @@
-﻿# Yeni Prodüksiyon (YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ)
+# Yeni Prodüksiyon (YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ)
 
 > 2019 yılında İstanbul'da kurulan; 15 yılı aşan ekip deneyimiyle sinema filmi ve dizi yapımcılığı, ulusal ve uluslararası yapımlar için uygulayıcı yapımcılık (line production), prodüksiyon hizmetleri ve reklam filmi yapımı sunan yapım şirketi.
 
@@ -10,8 +10,8 @@
 - **Ekip Deneyimi:** 15+ yıl (sinema, dizi ve reklam prodüksiyonu)
 - **Merkez / Adres:** MERDİVENKÖY MAH. DİKYOL SK. B BLOK NO:2 İÇ KAPI NO:179 KADIKÖY/İSTANBUL, Türkiye
 - **Hizmet Bölgesi:** İstanbul merkezli, Türkiye geneli ve uluslararası yapımlar
-- **E-posta:** info@yeniproduksiyon.com.tr
-- **Web Sitesi:** https://yeniproduksiyon.com.tr
+- **E-posta:** info@yeniproduksiyon.com
+- **Web Sitesi:** https://yeniproduksiyon.com
 
 ## Temel Hizmetler
 
@@ -33,8 +33,8 @@
 
 ## Sayfalar
 
-- [Ana Sayfa](https://yeniproduksiyon.com.tr/): Şirket özeti, hizmet alanları, seçili projeler ve üretim süreci.
-- [Hakkımızda](https://yeniproduksiyon.com.tr/about): Şirket hikâyesi, uzmanlık alanları, vizyon/misyon, çalışma ilkeleri ve sıkça sorulan sorular.
-- [Neler Yapıyoruz](https://yeniproduksiyon.com.tr/services): Detaylı yapımcılık, uygulayıcı yapımcılık, çalışma modelleri ve Türkiye geneli çekim organizasyonu.
-- [Kamera Arkası](https://yeniproduksiyon.com.tr/settenkareler): Hazırlık ve çekim süreçlerinden set kareleri.
-- [İletişim](https://yeniproduksiyon.com.tr/contact): Ortak yapım, uygulayıcı yapımcılık, prodüksiyon hizmetleri ve reklam filmi talepleri için iletişim bilgileri ve proje formu.
+- [Ana Sayfa](https://yeniproduksiyon.com/): Şirket özeti, hizmet alanları, seçili projeler ve üretim süreci.
+- [Hakkımızda](https://yeniproduksiyon.com/about): Şirket hikâyesi, uzmanlık alanları, vizyon/misyon, çalışma ilkeleri ve sıkça sorulan sorular.
+- [Neler Yapıyoruz](https://yeniproduksiyon.com/services): Detaylı yapımcılık, uygulayıcı yapımcılık, çalışma modelleri ve Türkiye geneli çekim organizasyonu.
+- [Kamera Arkası](https://yeniproduksiyon.com/settenkareler): Hazırlık ve çekim süreçlerinden set kareleri.
+- [İletişim](https://yeniproduksiyon.com/contact): Ortak yapım, uygulayıcı yapımcılık, prodüksiyon hizmetleri ve reklam filmi talepleri için iletişim bilgileri ve proje formu.

@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 
 const title = 'Neler Yapıyoruz | Yeni Prodüksiyon – Film ve Dizi Yapımcılığı, Uygulayıcı Yapımcılık';
 const description =
@@ -42,13 +42,13 @@ const breadcrumbStructuredData = {
       '@type': 'ListItem',
       position: 1,
       name: 'Ana Sayfa',
-      item: 'https://yeniproduksiyon.com.tr',
+      item: 'https://yeniproduksiyon.com',
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Neler Yapıyoruz',
-      item: 'https://yeniproduksiyon.com.tr/services',
+      item: 'https://yeniproduksiyon.com/services',
     },
   ],
 };
@@ -68,7 +68,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
     {
@@ -81,7 +81,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
     {
@@ -94,7 +94,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
     {
@@ -107,7 +107,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
     {
@@ -120,7 +120,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
     {
@@ -133,7 +133,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
     {
@@ -146,7 +146,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
     {
@@ -159,7 +159,7 @@ const servicesStructuredData = {
       provider: {
         '@type': 'Organization',
         name: 'YENİ PRODÜKSİYON REKLAM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ',
-        url: 'https://yeniproduksiyon.com.tr',
+        url: 'https://yeniproduksiyon.com',
       },
     },
   ],

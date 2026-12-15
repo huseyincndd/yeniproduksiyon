@@ -42,13 +42,13 @@ const breadcrumbStructuredData = {
       '@type': 'ListItem',
       position: 1,
       name: 'Ana Sayfa',
-      item: 'https://yeniproduksiyon.com.tr',
+      item: 'https://yeniproduksiyon.com',
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Kamera Arkası',
-      item: 'https://yeniproduksiyon.com.tr/settenkareler',
+      item: 'https://yeniproduksiyon.com/settenkareler',
     },
   ],
 };

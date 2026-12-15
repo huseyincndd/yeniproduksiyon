@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
@@ -201,7 +201,7 @@ const AydinlatmaMetniPage = () => {
                         birini kullanarak aşağıdaki kanallardan başvurabilirsiniz:
                       </p>
                       <ul className="list-disc list-inside space-y-2 ml-4">
-                        <li>E-posta: info@yeniproduksiyon.com.tr</li>
+                        <li>E-posta: info@yeniproduksiyon.com</li>
                         <li>Adres: MERDİVENKÖY MAH. DİKYOL SK. B BLOK NO:2 İÇ KAPI NO:179 KADIKÖY/İSTANBUL</li>
                         <li>Telefon: +90 (555) 123 45 67</li>
                       </ul>

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
@@ -386,7 +386,7 @@ const SiteHaritasiPage = () => {
                         </svg>
                       </div>
                       <h3 className="text-lg font-semibold text-white mb-2">E-posta</h3>
-                      <p className="text-white/70">info@yeniproduksiyon.com.tr</p>
+                      <p className="text-white/70">info@yeniproduksiyon.com</p>
                     </div>
                     
                     <div className="text-center">
